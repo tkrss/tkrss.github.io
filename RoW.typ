@@ -5,7 +5,7 @@
 // Offset equation counter to start at 70
 #counter(math.equation).update(69)
 
-= Rest of the World (RoW)
+= Rest of the World (RoW)-Current Account Balance 
 
 In each area, real import is defined by a logarithm function of both the
 international price gap and the real domestic disposable income:
